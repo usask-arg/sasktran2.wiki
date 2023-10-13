@@ -33,6 +33,7 @@ Open the folder in vscode. Do ctrl+shift+P to open the settings search menu, and
     "cmake.configureArgs": [
         "-DCMAKE_PREFIX_PATH=CONDA_ENV_ROOT",
         "-DSKTRAN_BLAS_VENDOR=OpenBLAS",
+        "-DCOPY_TESTING_DLLS=ON",
         "-DBUILD_TESTS=ON"
     ]
 ```
