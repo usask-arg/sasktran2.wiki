@@ -1,5 +1,16 @@
+In order to develop SASKTRAN2 locally you will need
+
+- cmake
+- C++ compiler
+- A BLAS/Lapack Library
+- Optionally Eigen3, spdlog, and Catch2
+
+If you know how to install all of these things on your platform of choice, great, do that and it should work. If you don't know
+where to begin, read on.
+
+
 Local Installation
-------------------
+==================
 The easiest way to set up a local development environment for SASKTRAN2 is to first create a conda environment with all of the required dependencies
 
 `conda create -n sasktran2-dev-env -c conda-forge python=3.11 numpy pybind11 spdlog matplotlib xarray ruff libblas=*=*openblas libcblas=*=*openblas liblapack=*=*openblas liblapacke=*=*openblas eigen scikit-build-core catch2 openblas`
@@ -18,7 +29,7 @@ pip install -e .
 to install the package locally.
 
 IDE Configuration
------------------
+=================
 First run
 
 `python -c "import os; print(os.environ['CONDA_PREFIX'])"`
@@ -26,7 +37,7 @@ First run
 which will print out a directory.  Make note of this directory.
 
 Visual Studio Code
-==================
+------------------
 Open the folder in vscode. Do ctrl+shift+P to open the settings search menu, and select "Preferences: Open Workspace Settings (JSON). Add the following to the file:
 
 ```
