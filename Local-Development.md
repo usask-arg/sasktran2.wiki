@@ -51,5 +51,49 @@ Open the folder in vscode. Do ctrl+shift+P to open the settings search menu, and
 where `CONDA_ENV_ROOT` is the path found from above.  NOTE on windows it is necessary to append `/Library` to the path.
 
 
+Code Style
+==========
+For Python code we follow the black code style (https://black.readthedocs.io/en/stable/the_black_code_style/current_style.html), and for C++ code we do not directly follow a published style.  C++ code is auto-formatted through `clang-format` so typically you do not have to worry about it.
 
+For both we recommend using the provided pre-commit hook to automatically both format and check your code.  These can be installed with
 
+```
+pip install pre-commit
+```
+
+You can run the formatters manually by typing
+
+```
+pre-commit run -a
+```
+
+You will see output that looks like
+
+```
+check for added large files..............................................Passed
+check for case conflicts.................................................Passed
+check for merge conflicts................................................Passed
+check for broken symlinks............................(no files to check)Skipped
+check yaml...............................................................Passed
+debug statements (python)................................................Passed
+fix end of files.........................................................Passed
+mixed line ending........................................................Passed
+fix requirements.txt.................................(no files to check)Skipped
+trim trailing whitespace.................................................Passed
+black....................................................................Passed
+ruff.....................................................................Passed
+Tabs remover.............................................................Passed
+cmake-format.............................................................Passed
+clang-format.............................................................Passed
+```
+
+If you want, you can then run 
+
+```
+pre-commit install
+```
+
+which will set up the pre commit hooks to run automatically every-time you commit to the repository.
+
+We highly recommend using the pre commit hooks. On every pull request these checks are automatically ran, and the code will not be merged in
+if any fail.  Using the pre commit hooks locally saves everyone time.
