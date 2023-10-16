@@ -13,7 +13,7 @@ Local Installation
 ==================
 The easiest way to set up a local development environment for SASKTRAN2 is to first create a conda environment with all of the required dependencies
 
-`conda create -n sasktran2-dev-env -c conda-forge python=3.11 numpy pybind11 spdlog matplotlib xarray ruff libblas=*=*openblas libcblas=*=*openblas liblapack=*=*openblas liblapacke=*=*openblas eigen scikit-build-core catch2 openblas`
+`conda create -n sasktran2-dev-env -c conda-forge python=3.11 numpy pybind11 spdlog matplotlib xarray black ruff libblas=*=*openblas libcblas=*=*openblas liblapack=*=*openblas liblapacke=*=*openblas eigen scikit-build-core catch2 openblas`
 
 After creating the environment, activate it with 
 
@@ -97,3 +97,22 @@ which will set up the pre commit hooks to run automatically every-time you commi
 
 We highly recommend using the pre commit hooks. On every pull request these checks are automatically ran, and the code will not be merged in
 if any fail.  Using the pre commit hooks locally saves everyone time.
+
+
+Useful Visual Studio Code Extensions
+====================================
+
+C/C++ Extension Pack
+--------------------
+VS Code will likely install this by default. It includes almost mandatory extensions to develop C/C++ code
+
+C++ TestMate
+------------
+Adds support for the Catch2 tests used within the project, so you can run and debug individual tests.
+
+Python and Pylance
+------------------
+Almost mandatory extensions for Python development, VS Code likely will ask to automatically install them when you open a Python file.
+
+autoDocstring - Python Docstring Generator
+------------------------------------------
