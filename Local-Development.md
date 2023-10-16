@@ -114,5 +114,10 @@ Python and Pylance
 ------------------
 Almost mandatory extensions for Python development, VS Code likely will ask to automatically install them when you open a Python file.
 
-autoDocstring - Python Docstring Generator
-------------------------------------------
+Formatting Tools
+----------------
+Several extensions can help with automatic formatting:
+
+ - `autoDocstring - Python Docstring Generator`: Helps you create Python docstrings faster
+ - `Black Formatter`: Automatically formats Python code with the style the project uses
+ - `Clang-Format`: Automatically formats c++ code with the style the project uses
