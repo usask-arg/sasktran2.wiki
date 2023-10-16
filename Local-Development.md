@@ -13,7 +13,7 @@ Local Installation
 ==================
 The easiest way to set up a local development environment for SASKTRAN2 is to first create a conda environment with all of the required dependencies
 
-`conda create -n sasktran2-dev-env -c conda-forge python=3.11 numpy pybind11 spdlog matplotlib xarray black ruff libblas=*=*openblas libcblas=*=*openblas liblapack=*=*openblas liblapacke=*=*openblas eigen scikit-build-core catch2 openblas`
+`conda create -n sasktran2-dev-env -c conda-forge python=3.11 numpy pybind11 spdlog matplotlib xarray black ruff libblas=*=*openblas libcblas=*=*openblas liblapack=*=*openblas liblapacke=*=*openblas eigen scikit-build-core catch2 openblas pytest`
 
 After creating the environment, activate it with 
 
