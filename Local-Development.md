@@ -138,3 +138,12 @@ Several extensions can help with automatic formatting:
  - `autoDocstring - Python Docstring Generator`: Helps you create Python docstrings faster
  - `Black Formatter`: Automatically formats Python code with the style the project uses
  - `Clang-Format`: Automatically formats c++ code with the style the project uses
+
+
+Stub Generation
+---------------
+pybind11 stubs are generated for the project through
+
+```
+pybind11-stubgen sasktran2 -o src/ --root-suffix=-stubs
+```
